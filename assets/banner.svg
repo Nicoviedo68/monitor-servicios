@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Monitor de servicios · Cortech</title>
+  <desc id="bannerDesc">Banner del centro de monitoreo de Cortech. Diagnostica fallos en tiempo real y avisa antes de que afecten la operación.</desc>
+  <defs>
+    <clipPath id="card">
+      <rect x="8" y="8" width="1264" height="464" rx="28"/>
+    </clipPath>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.48" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.78" cy="0.42" r="0.42">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="0.18" cy="0.9" r="0.4">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="480" fill="#040814"/>
+    <rect width="1280" height="480" fill="url(#grid)"/>
+    <rect width="1280" height="480" fill="url(#glowC)"/>
+    <rect width="1280" height="480" fill="url(#glowV)"/>
+    <g opacity="0.55">
+      <rect x="0" y="-40" width="1280" height="28" fill="#22d3ee" opacity="0.08">
+        <animate attributeName="y" values="-40;480" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <circle cx="86" cy="78" r="5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="86" cy="78" r="5" fill="none" stroke="#22d3ee" stroke-width="1.5">
+      <animate attributeName="r" values="6;16" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="104" y="84" fill="#22d3ee" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.2">CORTECH</text>
+    <text x="196" y="84" fill="#a78bfa" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">· EN PRODUCCIÓN</text>
+
+    <text x="72" y="168" fill="#f4f7fb" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="700">Monitor de</text>
+    <text x="72" y="236" fill="url(#titleGrad)" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="700">servicios</text>
+    <rect x="74" y="256" width="86" height="4" rx="2" fill="url(#bar)">
+      <animate attributeName="width" values="72;248;72" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="72" y="308" fill="#d5deea" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="500">Diagnostica fallos en tiempo real y avisa</text>
+    <text x="72" y="338" fill="#d5deea" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="500">antes de que afecten la operación.</text>
+
+    <g font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600">
+      <rect x="72" y="368" width="168" height="36" rx="18" fill="#07111f" stroke="#22d3ee" stroke-opacity="0.45"/>
+      <circle cx="94" cy="386" r="4" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="108" y="391" fill="#e7f8fc">Disponibilidad</text>
+
+      <rect x="252" y="368" width="132" height="36" rx="18" fill="#07111f" stroke="#a78bfa" stroke-opacity="0.55"/>
+      <circle cx="274" cy="386" r="4" fill="#a78bfa">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="288" y="391" fill="#f3eaff">MariaDB</text>
+
+      <rect x="396" y="368" width="122" height="36" rx="18" fill="#07111f" stroke="#22d3ee" stroke-opacity="0.35"/>
+      <circle cx="418" cy="386" r="4" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="432" y="391" fill="#e7f8fc">Alertas</text>
+    </g>
+
+    <text x="74" y="438" fill="#8ea0b8" font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0.4">n8n · un workflow · cada 15 min · Gmail · webhook</text>
+
+    <g>
+      <circle cx="1036" cy="230" r="168" fill="#22d3ee" opacity="0.05" filter="url(#soft)"/>
+      <circle cx="1036" cy="230" r="150" fill="none" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle cx="1036" cy="230" r="108" fill="none" stroke="#a78bfa" stroke-opacity="0.2"/>
+      <circle cx="1036" cy="230" r="64" fill="none" stroke="#22d3ee" stroke-opacity="0.28"/>
+      <path d="M1036 80 V380 M886 230 H1186" stroke="#22d3ee" stroke-opacity="0.1" stroke-width="1"/>
+
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 1036 230" to="360 1036 230" dur="8s" repeatCount="indefinite"/>
+        <path d="M1036 230 L1036 82 A148 148 0 0 1 1178 152 Z" fill="url(#sweep)"/>
+        <line x1="1036" y1="230" x2="1036" y2="82" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <circle cx="1036" cy="230" r="10" fill="none" stroke="#22d3ee" stroke-width="1.5">
+        <animate attributeName="r" values="12;150" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1036" cy="230" r="10" fill="none" stroke="#a78bfa" stroke-width="1.5">
+        <animate attributeName="r" values="12;150" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;0" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <g font-family="Segoe UI, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600">
+        <circle cx="1036" cy="122" r="7" fill="#22d3ee">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1036" y="104" fill="#d7f7fd" text-anchor="middle">HTTP</text>
+
+        <circle cx="1144" cy="230" r="7" fill="#a78bfa">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1162" y="226" fill="#f0e7ff">DB</text>
+
+        <circle cx="1036" cy="338" r="7" fill="#22d3ee">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1036" y="362" fill="#d7f7fd" text-anchor="middle">n8n</text>
+
+        <circle cx="928" cy="230" r="7" fill="#34d399">
+          <animate attributeName="opacity" values="0.4;1;0.4" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <text x="900" y="226" fill="#d8fbea" text-anchor="end">logs</text>
+      </g>
+
+      <circle cx="1036" cy="230" r="16" fill="#07111f" stroke="#22d3ee" stroke-width="2"/>
+      <circle cx="1036" cy="230" r="4" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <polyline fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7" points="760,430 792,430 804,418 820,444 836,422 852,430 900,430" stroke-dasharray="6 5">
+      <animate attributeName="stroke-dashoffset" values="0;-88" dur="2.8s" repeatCount="indefinite"/>
+    </polyline>
+  </g>
+  <rect x="8.75" y="8.75" width="1262.5" height="462.5" rx="28" fill="none" stroke="url(#frame)" stroke-width="1.5"/>
+</svg>
